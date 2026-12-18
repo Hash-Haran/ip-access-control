@@ -1,0 +1,5 @@
+# Allow this computer to reach the local demo.
+127.0.0.1
+
+# Sample rule for a subnet. Remove the # to enable it.
+# 192.168.1.0/24
